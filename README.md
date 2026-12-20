@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/portfolio-os-banner.svg" alt="Portfolio OS" width="100%" />
+  <img src="assets/project-house-hero.webp" alt="Portfolio OS" width="100%" />
 </p>
 
 # Portfolio OS
