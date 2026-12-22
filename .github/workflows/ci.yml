@@ -44,7 +44,7 @@ jobs:
           python -m pytest -q --cov=portfolio_os --cov-branch --cov-report=term-missing --cov-fail-under=90 2>&1 | tee pytest.txt
       - name: Upload quality diagnostics
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: quality-diagnostics
           path: |
